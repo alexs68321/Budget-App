@@ -1,10 +1,3 @@
-//
-//  Budget_AppApp.swift
-//  Budget App
-//
-//  Created by Alex Schnurrenberger on 02.02.2026.
-//
-
 import SwiftUI
 import SwiftData
 
@@ -12,9 +5,13 @@ import SwiftData
 struct Budget_AppApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            Account.self
         ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
+
+        let modelConfiguration = ModelConfiguration(
+            schema: schema,
+            isStoredInMemoryOnly: false
+        )
 
         do {
             return try ModelContainer(for: schema, configurations: [modelConfiguration])

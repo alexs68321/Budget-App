@@ -21,12 +21,31 @@
 			remoteGlobalIDString = DB0DADD32F31478700D106A6;
 			remoteInfo = "Budget App";
 		};
+		DB0DAE182F31581600D106A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB0DADCC2F31478700D106A6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB0DAE082F31581400D106A6;
+			remoteInfo = "Budget App macOS";
+		};
+		DB0DAE222F31581600D106A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB0DADCC2F31478700D106A6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB0DAE082F31581400D106A6;
+			remoteInfo = "Budget App macOS";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		DB0DADD42F31478700D106A6 /* Budget App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Budget App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		DB0DADE52F31478B00D106A6 /* Budget AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Budget AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		DB0DADEF2F31478B00D106A6 /* Budget AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Budget AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB0DAE092F31581400D106A6 /* Budget App macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Budget App macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB0DAE172F31581600D106A6 /* Budget App macOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Budget App macOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB0DAE212F31581600D106A6 /* Budget App macOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Budget App macOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBDB91332F34B17F00466FE6 /* Roadmap.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Roadmap.md; sourceTree = "<group>"; };
+		DBDB91342F34B19E00466FE6 /* Architecture.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Architecture.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -58,6 +77,21 @@
 			path = "Budget AppUITests";
 			sourceTree = "<group>";
 		};
+		DB0DAE0A2F31581400D106A6 /* Budget App macOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Budget App macOS";
+			sourceTree = "<group>";
+		};
+		DB0DAE1A2F31581600D106A6 /* Budget App macOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Budget App macOSTests";
+			sourceTree = "<group>";
+		};
+		DB0DAE242F31581600D106A6 /* Budget App macOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Budget App macOSUITests";
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -82,15 +116,40 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		DB0DAE062F31581400D106A6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB0DAE142F31581600D106A6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB0DAE1E2F31581600D106A6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		DB0DADCB2F31478700D106A6 = {
 			isa = PBXGroup;
 			children = (
+				DBDB91312F34B05800466FE6 /* Documentation */,
 				DB0DADD62F31478700D106A6 /* Budget App */,
 				DB0DADE82F31478B00D106A6 /* Budget AppTests */,
 				DB0DADF22F31478B00D106A6 /* Budget AppUITests */,
+				DB0DAE0A2F31581400D106A6 /* Budget App macOS */,
+				DB0DAE1A2F31581600D106A6 /* Budget App macOSTests */,
+				DB0DAE242F31581600D106A6 /* Budget App macOSUITests */,
 				DB0DADD52F31478700D106A6 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -101,8 +160,20 @@
 				DB0DADD42F31478700D106A6 /* Budget App.app */,
 				DB0DADE52F31478B00D106A6 /* Budget AppTests.xctest */,
 				DB0DADEF2F31478B00D106A6 /* Budget AppUITests.xctest */,
+				DB0DAE092F31581400D106A6 /* Budget App macOS.app */,
+				DB0DAE172F31581600D106A6 /* Budget App macOSTests.xctest */,
+				DB0DAE212F31581600D106A6 /* Budget App macOSUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		DBDB91312F34B05800466FE6 /* Documentation */ = {
+			isa = PBXGroup;
+			children = (
+				DBDB91342F34B19E00466FE6 /* Architecture.md */,
+				DBDB91332F34B17F00466FE6 /* Roadmap.md */,
+			);
+			path = Documentation;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -176,6 +247,74 @@
 			productReference = DB0DADEF2F31478B00D106A6 /* Budget AppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		DB0DAE082F31581400D106A6 /* Budget App macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB0DAE292F31581600D106A6 /* Build configuration list for PBXNativeTarget "Budget App macOS" */;
+			buildPhases = (
+				DB0DAE052F31581400D106A6 /* Sources */,
+				DB0DAE062F31581400D106A6 /* Frameworks */,
+				DB0DAE072F31581400D106A6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DB0DAE0A2F31581400D106A6 /* Budget App macOS */,
+			);
+			name = "Budget App macOS";
+			packageProductDependencies = (
+			);
+			productName = "Budget App macOS";
+			productReference = DB0DAE092F31581400D106A6 /* Budget App macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DB0DAE162F31581600D106A6 /* Budget App macOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB0DAE2C2F31581600D106A6 /* Build configuration list for PBXNativeTarget "Budget App macOSTests" */;
+			buildPhases = (
+				DB0DAE132F31581600D106A6 /* Sources */,
+				DB0DAE142F31581600D106A6 /* Frameworks */,
+				DB0DAE152F31581600D106A6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB0DAE192F31581600D106A6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DB0DAE1A2F31581600D106A6 /* Budget App macOSTests */,
+			);
+			name = "Budget App macOSTests";
+			packageProductDependencies = (
+			);
+			productName = "Budget App macOSTests";
+			productReference = DB0DAE172F31581600D106A6 /* Budget App macOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DB0DAE202F31581600D106A6 /* Budget App macOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB0DAE2F2F31581600D106A6 /* Build configuration list for PBXNativeTarget "Budget App macOSUITests" */;
+			buildPhases = (
+				DB0DAE1D2F31581600D106A6 /* Sources */,
+				DB0DAE1E2F31581600D106A6 /* Frameworks */,
+				DB0DAE1F2F31581600D106A6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB0DAE232F31581600D106A6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DB0DAE242F31581600D106A6 /* Budget App macOSUITests */,
+			);
+			name = "Budget App macOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "Budget App macOSUITests";
+			productReference = DB0DAE212F31581600D106A6 /* Budget App macOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -183,6 +322,10 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
+				KnownAssetTags = (
+					New,
+					"New-1",
+				);
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
@@ -196,6 +339,17 @@
 					DB0DADEE2F31478B00D106A6 = {
 						CreatedOnToolsVersion = 26.2;
 						TestTargetID = DB0DADD32F31478700D106A6;
+					};
+					DB0DAE082F31581400D106A6 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					DB0DAE162F31581600D106A6 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = DB0DAE082F31581400D106A6;
+					};
+					DB0DAE202F31581600D106A6 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = DB0DAE082F31581400D106A6;
 					};
 				};
 			};
@@ -216,6 +370,9 @@
 				DB0DADD32F31478700D106A6 /* Budget App */,
 				DB0DADE42F31478B00D106A6 /* Budget AppTests */,
 				DB0DADEE2F31478B00D106A6 /* Budget AppUITests */,
+				DB0DAE082F31581400D106A6 /* Budget App macOS */,
+				DB0DAE162F31581600D106A6 /* Budget App macOSTests */,
+				DB0DAE202F31581600D106A6 /* Budget App macOSUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -236,6 +393,27 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		DB0DADED2F31478B00D106A6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB0DAE072F31581400D106A6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB0DAE152F31581600D106A6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB0DAE1F2F31581600D106A6 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -266,6 +444,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		DB0DAE052F31581400D106A6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB0DAE132F31581600D106A6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB0DAE1D2F31581600D106A6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -278,6 +477,16 @@
 			isa = PBXTargetDependency;
 			target = DB0DADD32F31478700D106A6 /* Budget App */;
 			targetProxy = DB0DADF02F31478B00D106A6 /* PBXContainerItemProxy */;
+		};
+		DB0DAE192F31581600D106A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB0DAE082F31581400D106A6 /* Budget App macOS */;
+			targetProxy = DB0DAE182F31581600D106A6 /* PBXContainerItemProxy */;
+		};
+		DB0DAE232F31581600D106A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB0DAE082F31581400D106A6 /* Budget App macOS */;
+			targetProxy = DB0DAE222F31581600D106A6 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -590,6 +799,160 @@
 			};
 			name = Release;
 		};
+		DB0DAE2A2F31581600D106A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3BQ86KVSCH;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.alex.Budget-App-macOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DB0DAE2B2F31581600D106A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3BQ86KVSCH;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.alex.Budget-App-macOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DB0DAE2D2F31581600D106A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3BQ86KVSCH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.alex.Budget-App-macOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Budget App macOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Budget App macOS";
+			};
+			name = Debug;
+		};
+		DB0DAE2E2F31581600D106A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3BQ86KVSCH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.alex.Budget-App-macOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Budget App macOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Budget App macOS";
+			};
+			name = Release;
+		};
+		DB0DAE302F31581600D106A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3BQ86KVSCH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.alex.Budget-App-macOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Budget App macOS";
+			};
+			name = Debug;
+		};
+		DB0DAE312F31581600D106A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3BQ86KVSCH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.alex.Budget-App-macOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Budget App macOS";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -625,6 +988,33 @@
 			buildConfigurations = (
 				DB0DAE012F31478B00D106A6 /* Debug */,
 				DB0DAE022F31478B00D106A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB0DAE292F31581600D106A6 /* Build configuration list for PBXNativeTarget "Budget App macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB0DAE2A2F31581600D106A6 /* Debug */,
+				DB0DAE2B2F31581600D106A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB0DAE2C2F31581600D106A6 /* Build configuration list for PBXNativeTarget "Budget App macOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB0DAE2D2F31581600D106A6 /* Debug */,
+				DB0DAE2E2F31581600D106A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB0DAE2F2F31581600D106A6 /* Build configuration list for PBXNativeTarget "Budget App macOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB0DAE302F31581600D106A6 /* Debug */,
+				DB0DAE312F31581600D106A6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

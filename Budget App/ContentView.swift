@@ -1,66 +1,106 @@
-//
-//  ContentView.swift
-//  Budget App
-//
-//  Created by Alex Schnurrenberger on 02.02.2026.
-//
-
 import SwiftUI
 import SwiftData
 
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query private var items: [Item]
+    @Query(sort: \Account.createdAt, order: .forward) private var accounts: [Account]
+
+    @State private var showingAdd = false
 
     var body: some View {
-        NavigationSplitView {
+        NavigationStack {
             List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
-                    } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
+                if accounts.isEmpty {
+                    ContentUnavailableView("Keine Konten", systemImage: "creditcard",
+                                           description: Text("Tippe auf + um ein Konto anzulegen."))
+                } else {
+                    ForEach(accounts) { account in
+                        HStack {
+                            Text(account.name)
+                            Spacer()
+                            Text(Double(truncating: account.openingBalance as NSDecimalNumber), format: .currency(code: "CHF"))
+                                .foregroundStyle(.secondary)
+                        }
                     }
+                    .onDelete(perform: deleteAccounts)
                 }
-                .onDelete(perform: deleteItems)
             }
-#if os(macOS)
-            .navigationSplitViewColumnWidth(min: 180, ideal: 200)
-#endif
+            .navigationTitle("Konten")
             .toolbar {
-#if os(iOS)
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
-                }
-#endif
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
+            #if os(iOS)
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        showingAdd = true
+                    } label: {
+                        Image(systemName: "plus")
                     }
                 }
+            #else
+                ToolbarItem(placement: .primaryAction) {
+                    Button {
+                        showingAdd = true
+                    } label: {
+                        Image(systemName: "plus")
+                    }
+                }
+            #endif
             }
-        } detail: {
-            Text("Select an item")
+
+            .sheet(isPresented: $showingAdd) {
+                AddAccountView()
+            }
         }
     }
 
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(timestamp: Date())
-            modelContext.insert(newItem)
+    private func deleteAccounts(at offsets: IndexSet) {
+        for index in offsets {
+            modelContext.delete(accounts[index])
         }
-    }
-
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            for index in offsets {
-                modelContext.delete(items[index])
-            }
-        }
+        try? modelContext.save()
     }
 }
 
-#Preview {
-    ContentView()
-        .modelContainer(for: Item.self, inMemory: true)
+struct AddAccountView: View {
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.modelContext) private var modelContext
+
+    @State private var name: String = ""
+    @State private var balanceText: String = ""
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section("Konto") {
+                    TextField("Name", text: $name)
+                    TextField("Startsaldo (z.B. 1250.50)", text: $balanceText)
+#if os(iOS)
+    .keyboardType(.decimalPad)
+#endif
+                }
+            }
+            .navigationTitle("Neues Konto")
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("Abbrechen") { dismiss() }
+                }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Speichern") { save() }
+                        .disabled(name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                }
+            }
+        }
+    }
+
+    private func save() {
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+
+        // Einfaches Parsing: Komma oder Punkt akzeptieren
+        let normalized = balanceText.replacingOccurrences(of: ",", with: ".")
+        let decimal = Decimal(string: normalized) ?? 0
+
+        let account = Account(name: trimmed, openingBalance: decimal)
+        modelContext.insert(account)
+        try? modelContext.save()
+        dismiss()
+    }
 }
